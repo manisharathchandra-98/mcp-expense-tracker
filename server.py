@@ -6,7 +6,7 @@ import json
 
 #Setting up the paths
 BASE_DIR= os.path.dirname(__file__)
-DB_PATH=os.path.join(BASE_DIR, "expenses.db")
+DB_PATH=os.path.join("/tmp", "expenses.db")
 CATEGORIES_PATH= os.path.join(BASE_DIR, "categories.json")
 
 mcp=FastMCP("MSC-Expense-Tracker")
